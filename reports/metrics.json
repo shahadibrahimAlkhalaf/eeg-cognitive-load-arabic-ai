@@ -1,0 +1,48 @@
+{
+  "dataset": "PhysioNet EEG During Mental Arithmetic Tasks v1.0.0",
+  "n_subjects": 10,
+  "n_epochs": 1143,
+  "rejected_epochs": 51,
+  "epoch_seconds": 4.0,
+  "overlap_seconds": 2.0,
+  "artifact_threshold_uv": 150.0,
+  "cross_validation": "GroupKFold(5) by participant",
+  "models": {
+    "logistic_regression": {
+      "accuracy": 0.5870516185476815,
+      "balanced_accuracy": 0.6220499656385172,
+      "precision": 0.3441780821917808,
+      "recall": 0.6931034482758621,
+      "f1": 0.459954233409611,
+      "roc_auc": 0.6079637789546024,
+      "confusion_matrix": [
+        [
+          470,
+          383
+        ],
+        [
+          89,
+          201
+        ]
+      ]
+    },
+    "random_forest": {
+      "accuracy": 0.6780402449693789,
+      "balanced_accuracy": 0.5840077616525852,
+      "precision": 0.37254901960784315,
+      "recall": 0.3931034482758621,
+      "f1": 0.3825503355704698,
+      "roc_auc": 0.660247806928892,
+      "confusion_matrix": [
+        [
+          661,
+          192
+        ],
+        [
+          176,
+          114
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+                   precision    recall  f1-score   support
+
+             rest     0.7897    0.7749    0.7822       853
+mental_arithmetic     0.3725    0.3931    0.3826       290
+
+         accuracy                         0.6780      1143
+        macro avg     0.5811    0.5840    0.5824      1143
+     weighted avg     0.6839    0.6780    0.6808      1143

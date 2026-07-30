@@ -2,6 +2,8 @@
 __pycache__/
 *.pyc
 .DS_Store
+.cache/
+.mplconfig/
 data/raw/*
 !data/raw/.gitkeep
 data/processed/*
