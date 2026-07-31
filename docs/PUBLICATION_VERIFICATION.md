@@ -55,3 +55,17 @@ The following checked-in result artifacts were verified as present and nonempty:
 - Random Forest feature-importance figure
 
 All figures are readable PNG images generated from the real verified run.
+
+## Public GitHub verification
+
+- Public URL: `https://github.com/shahadibrahimAlkhalaf/eeg-cognitive-load-arabic-ai`
+- Visibility: public
+- Default branch: `main`
+- Backup branch: `backup-before-publication`
+- Issues: enabled
+- Homepage: `https://shahadalkhalaf.com`
+- License recognized by GitHub: MIT
+- Repository topics: all ten requested research topics configured
+- GitHub Actions: tests and compilation workflow passed
+- Fresh-clone verification: 4 tests passed; compilation passed; figures and
+  reports present; no raw EDFs, model binaries, secrets, or private paths found
