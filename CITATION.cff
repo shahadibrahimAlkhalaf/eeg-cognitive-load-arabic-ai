@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite it using this metadata."
+title: "EEG-Based Cognitive Load Classification"
+type: software
+authors:
+  - family-names: Alkhalaf
+    given-names: "Shahad Ibrahim"
+version: 0.1.0
+date-released: 2026-07-31
+repository-code: "https://github.com/shahadalkhalaf/eeg-cognitive-load-arabic-ai"
+license: MIT
+keywords:
+  - EEG
+  - cognitive load
+  - brain-computer interface
+  - machine learning
+  - MNE-Python
+  - human-AI interaction
+  - Arabic AI
+  - neuroadaptive systems
+abstract: >-
+  Reproducible EEG machine-learning software for participant-grouped
+  classification of rest versus mental arithmetic, developed as a technical
+  foundation for future neuroadaptive Arabic-language AI research.

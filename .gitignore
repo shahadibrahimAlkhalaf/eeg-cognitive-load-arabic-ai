@@ -1,14 +1,54 @@
+# Python environments and bytecode
 .venv/
+venv/
+env/
 __pycache__/
-*.pyc
+*.py[cod]
+*.so
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Operating-system and tool state
 .DS_Store
 .cache/
 .mplconfig/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.part
+*~
+
+# Raw/private data (PhysioNet data is downloaded locally)
+*.edf
 data/raw/*
 !data/raw/.gitkeep
+
+# Generated feature tables
 data/processed/*
 !data/processed/.gitkeep
+
+# Trained model binaries
+models/*.joblib
+models/*.pkl
 models/*
 !models/.gitkeep
+
+# Generated figures are ignored by default; selected verified results are public
 reports/figures/*
 !reports/figures/.gitkeep
+!reports/figures/confusion_matrix_logistic_regression.png
+!reports/figures/confusion_matrix_random_forest.png
+!reports/figures/logistic_regression_feature_effects.png
+!reports/figures/random_forest_feature_effects.png

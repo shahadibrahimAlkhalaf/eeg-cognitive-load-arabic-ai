@@ -15,6 +15,18 @@
 - [x] Finish macOS README and next-phase Arabic study protocol
 - [x] Record final verified results and limitations
 
+## Public repository preparation
+
+- [x] Create `backup-before-publication` branch at the verified project commit
+- [x] Scan tracked files and history for secrets and machine-specific paths
+- [x] Harden `.gitignore` and confirm raw EDF/model files are untracked
+- [x] Add MIT license, citation metadata, project metadata, and CI tests
+- [x] Rewrite academic portfolio README with verified results and limitations
+- [x] Visually inspect and include four real result figures
+- [x] Re-run dependency, test, compile, pipeline, and artifact checks
+- [ ] Authenticate GitHub CLI
+- [ ] Create, configure, push, and publicly verify the GitHub repository
+
 ## Verified ten-participant result
 
 - 1,143 accepted epochs; 51 rejected

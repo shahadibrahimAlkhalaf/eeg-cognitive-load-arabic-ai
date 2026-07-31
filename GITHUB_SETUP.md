@@ -1,15 +1,28 @@
-# GitHub setup
+# GitHub maintainer notes
 
-After verifying the project locally:
+The public repository is designed to contain source code, tests, documentation,
+small text/JSON result summaries, and selected verified figures only.
+
+Before every release or push:
 
 ```bash
-git init
-git add .
-git commit -m "Initial EEG cognitive-load classification pipeline"
-git branch -M main
-git remote add origin YOUR_REPOSITORY_URL
-git push -u origin main
+.venv/bin/python -m pytest -q
+.venv/bin/python -m compileall -q src tests
+git status --short
+git diff --check
+git ls-files '*.edf' '*.joblib' '*.pkl' '.env*'
 ```
 
-Do not upload the downloaded EDF data files unless the dataset license and
-repository policy clearly permit redistribution. The `.gitignore` excludes them.
+The final command must produce no output. Raw PhysioNet EDF recordings,
+processed epoch tables, virtual environments, environment files, and trained
+model binaries must remain untracked. Never force-add ignored research data.
+
+The repository metadata is maintained in `CITATION.cff`, `pyproject.toml`, and
+`README.md`. Update the version consistently across these files when creating a
+new release.
+
+PhysioNet data is not redistributed. Users download it directly with:
+
+```bash
+.venv/bin/python src/download_physionet.py --subjects 10
+```
