@@ -24,7 +24,7 @@
 - [x] Rewrite academic portfolio README with verified results and limitations
 - [x] Visually inspect and include four real result figures
 - [x] Re-run dependency, test, compile, pipeline, and artifact checks
-- [ ] Authenticate GitHub CLI
+- [x] Authenticate GitHub CLI as `shahadibrahimAlkhalaf`
 - [ ] Create, configure, push, and publicly verify the GitHub repository
 
 ## Verified ten-participant result

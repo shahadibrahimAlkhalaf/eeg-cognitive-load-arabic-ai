@@ -126,7 +126,7 @@ effects; neither establishes a causal neural mechanism.
 Python 3.11 or newer is supported. The verified run used Python 3.14.
 
 ```bash
-git clone https://github.com/shahadalkhalaf/eeg-cognitive-load-arabic-ai.git
+git clone https://github.com/shahadibrahimAlkhalaf/eeg-cognitive-load-arabic-ai.git
 cd eeg-cognitive-load-arabic-ai
 python3 -m venv .venv
 .venv/bin/python -m pip install --upgrade pip
